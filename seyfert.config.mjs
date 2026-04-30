@@ -5,7 +5,8 @@ export default config.bot({
     token: process.env.BOT_TOKEN ?? "",
     locations: {
         base: "dist", // replace with "src" if using bun
-        commands: "commands"
+        commands: "commands",
+        events: "events",
     },
     intents: ["Guilds"],
     // This configuration is optional, in case you want to receive interactions via HTTP

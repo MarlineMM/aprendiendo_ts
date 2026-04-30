@@ -12,4 +12,5 @@ declare module 'seyfert' {
     interface UsingClient extends ParseClient<WorkerClient<true>> { }
 }
 
-client.start();
+client.start()
+    .then(() => client.uploadCommands({cachePath: "./commands.json"}))
